@@ -2,6 +2,10 @@
 layout: page
 title: Blog
 permalink: /blog/
+pagination: 
+  enabled: true
+  collection: posts
+  per_page: 5
 ---
 
 {% if paginator %}
