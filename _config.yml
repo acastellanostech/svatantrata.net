@@ -1,5 +1,5 @@
 title: Svatantrata
-description: Personal site, projects, blog, and homelab notes.
+description: Hardware and infrastructure projects by Alexander Castellanos, a UW–Madison student working toward computer engineering.
 url: https://svatantrata.net
 baseurl: ""
 
@@ -21,8 +21,8 @@ header_pages:
   - lab.md
 
 # Socials (fill later)
-github_username: PlatinumChest
-author: "Alexander"
+github_username: acastellanostech
+author: "Alexander Castellanos"
 
 # Permalinks
 permalink: /blog/:year/:month/:day/:title/

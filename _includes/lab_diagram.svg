@@ -1,0 +1,16 @@
+<svg viewBox="0 0 960 330" role="img" aria-labelledby="lab-t"><title id="lab-t">Lab layout: the internet reaches a MikroTik router, which feeds a Juniper switch for management and an Arista switch for storage. Both switches connect to the ProLiant servers and the Dell C6100. A Raspberry Pi watches the UPS that powers the servers.</title>
+<defs><marker id="c" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="arrow" d="M0 0L8 4L0 8Z"/></marker></defs>
+<path class="wire" d="M130 115H188M350 115H390M390 60V170M390 60H430M390 170H430"/>
+<path class="wire" d="M610 60H720M610 170H720M665 60V170"/>
+<path class="wire" d="M520 205V248"/>
+<path class="wire dash" d="M610 283H718" marker-end="url(#c)"/>
+<path class="wire dash" d="M820 250V207" marker-end="url(#c)"/>
+<rect class="part" x="20" y="85" width="110" height="60"/><text x="75" y="120">Internet</text>
+<rect class="part hot" x="190" y="75" width="160" height="80"/><text class="w" x="270" y="110">MikroTik RB5009</text><text class="s w" x="270" y="132">router and VPN</text>
+<rect class="part" x="430" y="25" width="180" height="70"/><text x="520" y="55">Arista 7050S</text><text class="s" x="520" y="76">10G storage network</text>
+<rect class="part" x="430" y="135" width="180" height="70"/><text x="520" y="165">Juniper EX2200</text><text class="s" x="520" y="186">1G management</text>
+<rect class="part" x="720" y="25" width="200" height="70"/><text x="820" y="55">2 × HP ProLiant</text><text class="s" x="820" y="76">256 GB of RAM each</text>
+<rect class="part" x="720" y="135" width="200" height="70"/><text x="820" y="165">Dell C6100</text><text class="s" x="820" y="186">4 nodes, 12 drives</text>
+<rect class="part" x="430" y="250" width="180" height="66"/><text x="520" y="279">Raspberry Pi 5</text><text class="s" x="520" y="300">watches the UPS</text>
+<rect class="part" x="720" y="250" width="200" height="66"/><text x="820" y="279">CyberPower UPS</text><text class="s" x="820" y="300">powers the servers</text>
+</svg>

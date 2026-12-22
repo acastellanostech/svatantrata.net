@@ -1,0 +1,20 @@
+<svg viewBox="0 0 960 296" role="img" aria-labelledby="cpu-t"><title id="cpu-t">Block diagram: the program counter feeds the instruction ROM, which feeds the decoder, immediate generator and register file. Those feed the ALU, which addresses data RAM and the memory-mapped LEDs and button. Results return to the register file.</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path class="arrow" d="M0 0L8 4L0 8Z"/></marker></defs>
+<g>
+<path class="wire" d="M100 160H138" marker-end="url(#a)"/><path class="wire" d="M260 160H318" marker-end="url(#a)"/>
+<path class="wire" d="M290 160V60H318" marker-end="url(#a)"/><path class="wire" d="M290 160V255H318" marker-end="url(#a)"/>
+<path class="wire" d="M470 160H568" marker-end="url(#a)"/><path class="wire" d="M470 255H520V195H568" marker-end="url(#a)"/>
+<path class="wire dash" d="M470 60H628V118" marker-end="url(#a)"/>
+<path class="wire" d="M690 160H768" marker-end="url(#a)"/><path class="wire" d="M730 160V255H768" marker-end="url(#a)"/>
+<path class="wire" d="M845 118V22H300V130H318" marker-end="url(#a)"/>
+</g>
+<rect class="part" x="20" y="120" width="80" height="80"/><text x="60" y="165">PC</text>
+<rect class="part" x="140" y="120" width="120" height="80"/><text x="200" y="156">Program ROM</text><text class="s" x="200" y="177">4 KB</text>
+<rect class="part" x="320" y="30" width="150" height="60"/><text x="395" y="56">Decoder</text><text class="s" x="395" y="76">9 opcode groups</text>
+<rect class="part" x="320" y="120" width="150" height="80"/><text x="395" y="156">Registers</text><text class="s" x="395" y="177">32 × 32-bit</text>
+<rect class="part" x="320" y="225" width="150" height="60"/><text x="395" y="260">Immediates</text>
+<rect class="part hot" x="570" y="120" width="120" height="100"/><text class="w" x="630" y="176">ALU</text>
+<rect class="part" x="770" y="120" width="150" height="80"/><text x="845" y="156">Data RAM</text><text class="s" x="845" y="177">4 KB, byte-addressable</text>
+<rect class="part" x="770" y="225" width="150" height="60"/><text x="845" y="251">LEDs and button</text><text class="s" x="845" y="271">memory-mapped</text>
+<text class="s" x="560" y="16">write back to registers</text><text class="s" x="560" y="52">control</text>
+</svg>

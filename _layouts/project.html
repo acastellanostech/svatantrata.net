@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article>
+<div class="strip"><div class="wrapper">
+<h1>{{ page.title | escape }}</h1>
+<p>{{ page.lead }}</p>
+<p class="status">{{ page.status }}</p>
+</div></div>
+<div class="wrapper body">
+{{ content }}
+<p class="back"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+</div>
+</article>

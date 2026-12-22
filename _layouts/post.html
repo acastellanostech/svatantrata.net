@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<article>
+<div class="strip"><div class="wrapper"><h1>{{ page.title | escape }}</h1><p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></p></div></div>
+<div class="wrapper body prose">{{ content }}</div>
+</article>
