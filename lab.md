@@ -42,10 +42,9 @@ lead: My home lab, where I practice running servers, storage and networks the wa
 | August 2025 | First servers, bought at a college auction, and the first network plan |
 | October 2025 | WireGuard remote access and the first UPS shutdown tests |
 | January 2026 | Storage moved to 10G, and the cluster was rebuilt |
-| December 2026 | Cluster brought back after months off, with a new automatic shutdown |
+| December 2026 | Cluster brought back after months off, with a new automatic shutdown · one server became a firewall with an isolated lab behind it · phone alerts for power problems, hosted at home |
 
 ## Next
 
-1. A lab firewall, with an isolated network behind it.
-2. A practice company network with Active Directory, to attack and defend.
-3. Self-hosted alerts for power and server problems.
+1. A practice company network with Active Directory, to attack and defend.
+2. Phone alerts that also work away from home, over the VPN.

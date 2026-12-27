@@ -23,7 +23,7 @@ img { height: auto; }
 .site-title { font: 700 1.25rem "IBM Plex Sans Condensed", sans-serif; color: var(--ink); text-decoration: none; padding: 8px 0; }
 .site-header nav { display: flex; gap: 20px; }
 .site-header nav a { color: var(--ink); text-decoration: none; padding: 10px 0; }
-.site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .36em; text-decoration-skip-ink: none; }
 
 .strip { padding: 44px 0 0; }
 .strip .wrapper::after { content: ""; display: block; border-bottom: 1px solid var(--line); margin-top: 28px; }
